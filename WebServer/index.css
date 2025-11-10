@@ -1,0 +1,158 @@
+body{
+    background:#333;
+    margin:0;
+    padding:0;
+    color:#fff;
+    text-shadow: 0 0 5px #000;
+    font-family: sans-serif;
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    width:100%;
+    overflow-x:hidden;
+}
+
+#currencyContainer{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+h1,h3,h5{
+    font-weight: bold;
+}
+h1{
+    font-size: 30px;
+    margin: 15px 0;
+}
+h3{
+    font-size: 24px;
+    margin:0;
+}
+h5{
+    font-size: 18px;
+    margin:0 5px;
+}
+
+.currencyBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:  column;
+    border:5px solid transparent;
+    border-radius: 10px;
+    padding: 10px 5px;
+    margin:15px 5px;
+    background:rgba(255,255,255,.2);
+    border-color:rgba(255,255,255,.1);
+    width:300px;
+}
+
+#ALGOBox{border-color:#111;background:#000;}
+#ATOMBox{border-color:#1F2235; background:#2e3148;}
+#BCHBox{border-color:#3F6818; background:#548d1d;}
+#BTCBox{border-color:#7A4B00; background:#995E00;}
+#DAIBox{border-color:#8E6E2F; background:#AD8538;}
+#EOSBox{border-color:#2B386D; background:#364583;}
+#ETCBox{border-color:#486e54; background:#669073;}
+#ETHBox{border-color:#222; background:#313131;}
+#KNCBox{border-color:#208265; background:#2BAC86;}
+#LINKBox{border-color:#112367; background:#0c278e;}
+#LTEBox{border-color:#264270; background:#345d9d;}
+#MKRBox{border-color:#03746e; background:#00a198;}
+#OMGBox{border-color:#18337C; background:#1D42A8;}
+#OXTBox{border-color:#513B9B; background:#5f45ba;}
+#REPBox{border-color:#341d50; background:#422367;}
+#USDBox{border-color:#124212; background:#145a14;}
+#XLMBox{border-color:#4C80A0; background:#68a3c8;}
+#XTZBox{border-color:#265baa; background:#2d7df8;}
+#ZRXBox{border-color:#000; background:#1e2126;}
+
+.infoContainer{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+    margin-top:10px;
+    width:100%;
+}
+
+.infoContainer > div{
+    width:50%;
+    margin:10px 0;
+}
+
+#logContainer{
+    text-align: left;
+    border-radius:10px;
+    margin:15px;
+    padding:5px 15px;
+    background-color:#000;
+    color:#5a5;
+}
+.logEntry{
+    margin:5px 0;
+}
+
+#totalsContainer{
+    display:flex;
+    justify-content: space-around;
+    margin:25px 0;
+}
+
+.totalBox{
+    font-size: 26px;
+}
+
+#errorBox{
+    width:80vw;
+    background-color: #9e5050;
+    border: 5px solid #6b3131;
+    border-radius: 15px;
+    padding:2.5vw 0;
+    text-align:center;
+    font-size: 58px;
+    font-weight: bold;
+    color:#fff;
+    box-sizing: border-box;
+    margin:25px auto;
+    display:none;
+}
+
+#errorBox.show{
+    display:flex;
+}
+
+@media screen and (max-width: 1000px){
+    #errorBox{
+        font-size: 32px;
+        width:100%;
+        border-radius:0;
+        margin:10px 0;
+    }
+
+    .currencyBox{
+        width:100%;
+        border-radius:0;
+        border:none;
+        margin: 5px 0;
+    }
+    .infoContainer{
+        justify-content: center;
+    }
+    .infoContainer > div{
+        width:125px;
+    }
+    .infoContainer > div:nth-child(3), .infoContainer > div:nth-child(4){
+        display:none;
+    }
+
+    #logContainer{
+        margin:0;
+        border-radius: 0;
+        width:100%;
+        box-sizing: border-box;
+    }
+}
